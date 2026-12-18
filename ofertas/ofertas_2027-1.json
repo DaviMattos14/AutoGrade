@@ -1,0 +1,3392 @@
+{
+ "_meta": {
+  "periodo": "2027-1",
+  "curso_filtrado": "BCC",
+  "arquivo_de_origem": "Planejado-2027-1 - Visualização.xlsx",
+  "gerado_em": "2026-12-18T19:14:26",
+  "aviso_da_planilha": "ATENÇÃO! As informações abaixo são PRELIMINARES e podem mudar sem aviso prévio",
+  "turmas_na_planilha": 102,
+  "turmas_exportadas": 57,
+  "turmas_ignoradas": {
+   "sem_vaga_para_o_curso": 45,
+   "restrita_a_outro_curso": 0
+  },
+  "turmas_com_codigos_cruzados": 5,
+  "placeholders_sem_disciplina": 4,
+  "legenda": {
+   "situacao": "confirmada = 'Abrir?' é SIM; externa = N/A (turma de outra unidade); pendente = sem informação; cancelada = NÃO",
+   "horario_completo": "false quando falta horário ou há horário ilegível; o motor deve tratar com cuidado ou descartar",
+   "aulas": "inicio_min e fim_min em minutos desde a meia-noite; dois encontros colidem se estão no mesmo dia e inicio_a < fim_b e inicio_b < fim_a",
+   "codigos_cruzados": "outros códigos sob os quais a mesma turma é listada (código antigo, pós-graduação); os encontros da turma podem estar em qualquer uma das linhas",
+   "listada_em": "código da linha da planilha em que o encontro ou a vaga aparece",
+   "horas_semanais": "coluna 'Horas' da planilha: horas de aula por semana (ex.: 4 para 60 h no semestre)"
+  }
+ },
+ "turmas": [
+  {
+   "codigo": "ICP131",
+   "nome": "Programação de Computadores I",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Ronald Chiesse"
+   ],
+   "tipo_de_oferta": "1 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 0,
+     "listada_em": "ICP131"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP131"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP131"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 5,
+   "id": "ICP131-1",
+   "codigo_no_curriculo": "ICP131"
+  },
+  {
+   "codigo": "ICP132",
+   "nome": "Processos de Software",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Eldânae Teixeira"
+   ],
+   "tipo_de_oferta": "1 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 0,
+     "listada_em": "ICP132"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP132"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP132"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 8,
+   "id": "ICP132-1",
+   "codigo_no_curriculo": "ICP132"
+  },
+  {
+   "codigo": "ICP133",
+   "nome": "Fund de Sistemas de Computação",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Silvana Rossetto"
+   ],
+   "tipo_de_oferta": "1 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 0,
+     "listada_em": "ICP133"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP133"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP133"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 11,
+   "id": "ICP133-1",
+   "codigo_no_curriculo": "ICP133"
+  },
+  {
+   "codigo": "ICP134",
+   "nome": "Números Inteiros Criptografia",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Matheus Adauto"
+   ],
+   "tipo_de_oferta": "1 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 0,
+     "listada_em": "ICP134"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP134"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP134"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 14,
+   "id": "ICP134-1",
+   "codigo_no_curriculo": "ICP134"
+  },
+  {
+   "codigo": "ICP135",
+   "nome": "Projeto de Carreira",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Maria Luiza Campos"
+   ],
+   "tipo_de_oferta": "1 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [
+    "BCC"
+   ],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 0,
+     "listada_em": "ICP135"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP135"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP135"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 17,
+   "id": "ICP135-1",
+   "codigo_no_curriculo": "ICP135"
+  },
+  {
+   "codigo": "ICP136",
+   "nome": "Introd Pensamento Dedutivo",
+   "codigos_cruzados": [],
+   "docentes": [
+    "João Carlos Pereira"
+   ],
+   "tipo_de_oferta": "1 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 0,
+     "listada_em": "ICP136"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP136"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": "F3-014",
+     "tipo_sala": "T",
+     "lotacao": 80,
+     "listada_em": "ICP136"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 20,
+   "id": "ICP136-1",
+   "codigo_no_curriculo": "ICP136"
+  },
+  {
+   "codigo": "ICP133",
+   "nome": "Fund de Sistemas de Computação",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Gabriel Caldas"
+   ],
+   "tipo_de_oferta": "1 T2",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 2,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC2",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP133"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP133"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP133"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 23,
+   "id": "ICP133-2",
+   "codigo_no_curriculo": "ICP133"
+  },
+  {
+   "codigo": "ICP136",
+   "nome": "Introd Pensamento Dedutivo",
+   "codigos_cruzados": [],
+   "docentes": [
+    "João Carlos Pereira"
+   ],
+   "tipo_de_oferta": "1 T2",
+   "categoria": "periodo",
+   "periodo_recomendado": 1,
+   "numero_da_turma": 2,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC2",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP136"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP136"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP136"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 26,
+   "id": "ICP136-2",
+   "codigo_no_curriculo": "ICP136"
+  },
+  {
+   "codigo": "ICP141",
+   "nome": "Programação de Computadores II",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Hugo Musso"
+   ],
+   "tipo_de_oferta": "2 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP141"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP141"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP141"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 29,
+   "id": "ICP141-1",
+   "codigo_no_curriculo": "ICP141"
+  },
+  {
+   "codigo": "ICP142",
+   "nome": "Organização de Dados I",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Sergio Serra"
+   ],
+   "tipo_de_oferta": "2 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 1,
+   "horas_semanais": 2,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP142"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP142"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 32,
+   "id": "ICP142-1",
+   "codigo_no_curriculo": "ICP142"
+  },
+  {
+   "codigo": "ICP143",
+   "nome": "Projeto Prático",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Marcos Leipnitz"
+   ],
+   "tipo_de_oferta": "2 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 1,
+   "horas_semanais": 2,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP143"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP143"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 35,
+   "id": "ICP143-1",
+   "codigo_no_curriculo": "ICP143"
+  },
+  {
+   "codigo": "ICP143",
+   "nome": "Projeto Prático",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Marcos Leipnitz"
+   ],
+   "tipo_de_oferta": "2 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 1,
+   "horas_semanais": 2,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP143"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP143"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 38,
+   "id": "ICP143-2",
+   "codigo_no_curriculo": "ICP143"
+  },
+  {
+   "codigo": "ICP144",
+   "nome": "Matemática Discreta",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Claudson Bornstein"
+   ],
+   "tipo_de_oferta": "2 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP144"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP144"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP144"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 41,
+   "id": "ICP144-1",
+   "codigo_no_curriculo": "ICP144"
+  },
+  {
+   "codigo": "ICP145",
+   "nome": "Habilidades Sociais p Trabalho",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Adriana Vivacqua"
+   ],
+   "tipo_de_oferta": "2 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 1,
+   "horas_semanais": 2,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP145"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP145"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 44,
+   "id": "ICP145-1",
+   "codigo_no_curriculo": "ICP145"
+  },
+  {
+   "codigo": "ICP141",
+   "nome": "Programação de Computadores II",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Giseli Lopes"
+   ],
+   "tipo_de_oferta": "2 T2",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 2,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 10,
+     "listada_em": "ICP141"
+    },
+    {
+     "curso": "CMT1",
+     "nome": "Bacharelado em Ciências Matemáticas e da Terra",
+     "vagas": 10,
+     "listada_em": "ICP141"
+    },
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 10,
+     "listada_em": "ICP141"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LEP2",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP141"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP141"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 47,
+   "id": "ICP141-2",
+   "codigo_no_curriculo": "ICP141"
+  },
+  {
+   "codigo": "ICP144",
+   "nome": "Matemática Discreta",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Matheus Adauto"
+   ],
+   "tipo_de_oferta": "2 T2",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 2,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 45,
+     "listada_em": "ICP144"
+    },
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 10,
+     "listada_em": "ICP144"
+    },
+    {
+     "curso": "MAA",
+     "nome": "Matemática Diurno",
+     "vagas": 5,
+     "listada_em": "ICP144"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP144"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP144"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 50,
+   "id": "ICP144-2",
+   "codigo_no_curriculo": "ICP144"
+  },
+  {
+   "codigo": "ICP115",
+   "nome": "Álgebra Linear Algorítmica",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Juliana Valério"
+   ],
+   "tipo_de_oferta": "3 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 3,
+   "numero_da_turma": 1,
+   "horas_semanais": 5,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP115"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP115"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP115"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP115"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 53,
+   "id": "ICP115-1",
+   "codigo_no_curriculo": "ICP115"
+  },
+  {
+   "codigo": "ICP116",
+   "nome": "Estrutura dos Dados",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Claudson Bornstein"
+   ],
+   "tipo_de_oferta": "3 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 3,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 50,
+     "listada_em": "ICP116"
+    },
+    {
+     "curso": "CMT1",
+     "nome": "Bacharelado em Ciências Matemáticas e da Terra",
+     "vagas": 4,
+     "listada_em": "ICP116"
+    },
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 6,
+     "listada_em": "ICP116"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP116"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP116"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 56,
+   "id": "ICP116-1",
+   "codigo_no_curriculo": "ICP116"
+  },
+  {
+   "codigo": "ICP237",
+   "nome": "Introd à Modelagem de Sistemas",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Juliana França"
+   ],
+   "tipo_de_oferta": "3 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 3,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP237"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 900,
+     "fim_min": 1020,
+     "inicio": "15:00",
+     "fim": "17:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP237"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 900,
+     "fim_min": 1020,
+     "inicio": "15:00",
+     "fim": "17:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP237"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 59,
+   "id": "ICP237-1",
+   "codigo_no_curriculo": "ICP237"
+  },
+  {
+   "codigo": "ICP238",
+   "nome": "Introd à Computação Numérica",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Amaury Cruz"
+   ],
+   "tipo_de_oferta": "3 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 3,
+   "numero_da_turma": 1,
+   "horas_semanais": 2,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP238"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP238"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 62,
+   "id": "ICP238-1",
+   "codigo_no_curriculo": "ICP238"
+  },
+  {
+   "codigo": "ICP239",
+   "nome": "Programação Orientada a Objeto",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Vinícius Gusmão"
+   ],
+   "tipo_de_oferta": "3 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 3,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP239"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP239"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP239"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 65,
+   "id": "ICP239-1",
+   "codigo_no_curriculo": "ICP239"
+  },
+  {
+   "codigo": "ICP238",
+   "nome": "Introd à Computação Numérica",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Marcello Goulart"
+   ],
+   "tipo_de_oferta": "3 T2",
+   "categoria": "periodo",
+   "periodo_recomendado": 3,
+   "numero_da_turma": 2,
+   "horas_semanais": 2,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP238"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": null,
+     "lotacao": 60,
+     "listada_em": "ICP238"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 68,
+   "id": "ICP238-2",
+   "codigo_no_curriculo": "ICP238"
+  },
+  {
+   "codigo": "ICP246",
+   "nome": "Arquitet Comput e Sist Operac",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Valéria Bastos"
+   ],
+   "tipo_de_oferta": "4 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 4,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP246"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP246"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP246"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 71,
+   "id": "ICP246-1",
+   "codigo_no_curriculo": "ICP246"
+  },
+  {
+   "codigo": "ICP248",
+   "nome": "Comput Científ e Análise Dados",
+   "codigos_cruzados": [],
+   "docentes": [
+    "João Paixão"
+   ],
+   "tipo_de_oferta": "4 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 4,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 50,
+     "listada_em": "ICP248"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP248"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP248"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 74,
+   "id": "ICP248-1",
+   "codigo_no_curriculo": "ICP248"
+  },
+  {
+   "codigo": "ICP249",
+   "nome": "Tecnologia e Sociedade",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Jonice Oliveira"
+   ],
+   "tipo_de_oferta": "4 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 4,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP249"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP249"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP249"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 77,
+   "id": "ICP249-1",
+   "codigo_no_curriculo": "ICP249"
+  },
+  {
+   "codigo": "ICP489",
+   "nome": "Banco de Dados I",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Vivian Santos"
+   ],
+   "tipo_de_oferta": "4 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 4,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 50,
+     "listada_em": "ICP489"
+    },
+    {
+     "curso": "CMT1",
+     "nome": "Bacharelado em Ciências Matemáticas e da Terra",
+     "vagas": 4,
+     "listada_em": "ICP489"
+    },
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 6,
+     "listada_em": "ICP489"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP489"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP489"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 80,
+   "id": "ICP489-1",
+   "codigo_no_curriculo": "ICP489"
+  },
+  {
+   "codigo": "ICP489",
+   "nome": "Banco de Dados I",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Giseli Lopes"
+   ],
+   "tipo_de_oferta": "4 T2",
+   "categoria": "periodo",
+   "periodo_recomendado": 4,
+   "numero_da_turma": 2,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 15,
+     "listada_em": "ICP489"
+    },
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 10,
+     "listada_em": "ICP489"
+    },
+    {
+     "curso": "CMT1",
+     "nome": "Bacharelado em Ciências Matemáticas e da Terra",
+     "vagas": 5,
+     "listada_em": "ICP489"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP489"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LAB1",
+     "tipo_sala": "L",
+     "lotacao": 30,
+     "listada_em": "ICP489"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 83,
+   "id": "ICP489-2",
+   "codigo_no_curriculo": "ICP489"
+  },
+  {
+   "codigo": "ICP123",
+   "nome": "Linguagens Formais",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Hugo Nobrega"
+   ],
+   "tipo_de_oferta": "5 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 5,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP123"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP123"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP123"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 86,
+   "id": "ICP123-1",
+   "codigo_no_curriculo": "ICP123"
+  },
+  {
+   "codigo": "ICP350",
+   "nome": "Modelagem e Aval de Desempenho",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Ronald Chiesse"
+   ],
+   "tipo_de_oferta": "5 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 5,
+   "numero_da_turma": 1,
+   "horas_semanais": null,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP350"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP350"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP350"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 89,
+   "id": "ICP350-1",
+   "codigo_no_curriculo": "ICP350"
+  },
+  {
+   "codigo": "ICP351",
+   "nome": "Model Matemát e Computacional",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Daniel Alfaro"
+   ],
+   "tipo_de_oferta": "5 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 5,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP351"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP351"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP351"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 92,
+   "id": "ICP351-1",
+   "codigo_no_curriculo": "ICP351"
+  },
+  {
+   "codigo": "ICP353",
+   "nome": "Computadores e Programação",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Valéria Bastos"
+   ],
+   "tipo_de_oferta": "5 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 5,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP353"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP353"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP353"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 95,
+   "id": "ICP353-1",
+   "codigo_no_curriculo": "ICP353"
+  },
+  {
+   "codigo": "ICP368",
+   "nome": "Algoritmos e Grafos",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Vinícius Gusmão"
+   ],
+   "tipo_de_oferta": "5 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 5,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP368"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP368"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP368"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 98,
+   "id": "ICP368-1",
+   "codigo_no_curriculo": "ICP368"
+  },
+  {
+   "codigo": "ICP361",
+   "nome": "Programação Concorrente",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Gabriel Pereira"
+   ],
+   "tipo_de_oferta": "6 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 6,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP361"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP361"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": null,
+     "tipo_sala": "L",
+     "lotacao": null,
+     "listada_em": "ICP361"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 101,
+   "id": "ICP361-1",
+   "codigo_no_curriculo": "ICP361"
+  },
+  {
+   "codigo": "ICP362",
+   "nome": "Redes de Computadores I",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Gabriel Caldas"
+   ],
+   "tipo_de_oferta": "6 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 6,
+   "numero_da_turma": 1,
+   "horas_semanais": 2,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP362"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP362"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP362"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 104,
+   "id": "ICP362-1",
+   "codigo_no_curriculo": "ICP362"
+  },
+  {
+   "codigo": "ICP363",
+   "nome": "Introd Aprendizado de Máquina",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Silas Lima Filho"
+   ],
+   "tipo_de_oferta": "6 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 6,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP363"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "P",
+     "sala": "LEP1",
+     "tipo_sala": "L",
+     "lotacao": 60,
+     "listada_em": "ICP363"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP363"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 107,
+   "id": "ICP363-1",
+   "codigo_no_curriculo": "ICP363"
+  },
+  {
+   "codigo": "ICP365",
+   "nome": "Otimização",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Luziane Mendonça"
+   ],
+   "tipo_de_oferta": "6 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 6,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP365"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP365"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP365"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 110,
+   "id": "ICP365-1",
+   "codigo_no_curriculo": "ICP365"
+  },
+  {
+   "codigo": "ICP370",
+   "nome": "Lógica e Computabilidade",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Aloisio Pina"
+   ],
+   "tipo_de_oferta": "6 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 6,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP370"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP370"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP370"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 113,
+   "id": "ICP370-1",
+   "codigo_no_curriculo": "ICP370"
+  },
+  {
+   "codigo": "ICP472",
+   "nome": "Metodologia da Pesquisa",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Carla Delgado"
+   ],
+   "tipo_de_oferta": "7 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 7,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 35,
+     "listada_em": "ICP472"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP472"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP472"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 116,
+   "id": "ICP472-1",
+   "codigo_no_curriculo": "ICP472"
+  },
+  {
+   "codigo": "ICP473",
+   "nome": "Segurança da Informação",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Daniel Sadoc"
+   ],
+   "tipo_de_oferta": "7 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 7,
+   "numero_da_turma": 1,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "ICP473"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP473"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP473"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 119,
+   "id": "ICP473-1",
+   "codigo_no_curriculo": "ICP473"
+  },
+  {
+   "codigo": "ICP103",
+   "nome": "Análise de Risco",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Eber Schmitz",
+    "Daniel Sadoc"
+   ],
+   "tipo_de_oferta": "BCMT",
+   "categoria": "outra",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 10,
+     "listada_em": "ICP103"
+    },
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 20,
+     "listada_em": "ICP103"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP103"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP103"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 125,
+   "id": "ICP103-1",
+   "codigo_no_curriculo": "ICP103"
+  },
+  {
+   "codigo": "ICP359",
+   "nome": "Introd ao Suporte à Decisão",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Aloisio Pina"
+   ],
+   "tipo_de_oferta": "BCMT",
+   "categoria": "outra",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 10,
+     "listada_em": "ICP359"
+    },
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 20,
+     "listada_em": "ICP359"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP359"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP359"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 128,
+   "id": "ICP359-1",
+   "codigo_no_curriculo": "ICP359"
+  },
+  {
+   "codigo": "ICP102",
+   "nome": "Tecn para Grandes Vol de Dados",
+   "codigos_cruzados": [
+    {
+     "codigo": "ICP746",
+     "nome": "Top Esp Met Tec Computação I",
+     "tipo_de_oferta": "PPGI",
+     "numero_siga": null
+    }
+   ],
+   "docentes": [
+    "Vivian Santos"
+   ],
+   "tipo_de_oferta": "BCMT",
+   "categoria": "outra",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 5,
+     "listada_em": "ICP102"
+    },
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 20,
+     "listada_em": "ICP102"
+    },
+    {
+     "curso": "PPGI",
+     "nome": "Pós-Graduação Informática",
+     "vagas": 5,
+     "listada_em": "ICP746"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "P",
+     "sala": "LabDados",
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP102"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP102"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 131,
+   "id": "ICP102-1",
+   "codigo_no_curriculo": "ICP102"
+  },
+  {
+   "codigo": "ICP622",
+   "nome": "Program Paralela e Distribuída",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Gabriel Pereira"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 25,
+     "listada_em": "ICP622"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LAB1",
+     "tipo_sala": null,
+     "lotacao": 30,
+     "listada_em": "ICP622"
+    },
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "P",
+     "sala": "LAB1",
+     "tipo_sala": null,
+     "lotacao": 30,
+     "listada_em": "ICP622"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 134,
+   "id": "ICP622-1",
+   "codigo_no_curriculo": "ICP622"
+  },
+  {
+   "codigo": "ICP025",
+   "nome": "Computação em Nuvem",
+   "codigos_cruzados": [
+    {
+     "codigo": "ICP705",
+     "nome": "Ambientes Programação Paralela",
+     "tipo_de_oferta": "PPGI",
+     "numero_siga": null
+    },
+    {
+     "codigo": "ICP712",
+     "nome": "Tóp Esp Sistemas Computação II",
+     "tipo_de_oferta": "PPGI",
+     "numero_siga": null
+    }
+   ],
+   "docentes": [
+    "Marcos Leipnitz"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP025"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP025"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "P",
+     "sala": "LAB1",
+     "tipo_sala": null,
+     "lotacao": 30,
+     "listada_em": "ICP705"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 137,
+   "id": "ICP025-1",
+   "codigo_no_curriculo": "ICP025"
+  },
+  {
+   "codigo": "ICP491",
+   "nome": "Banco de Dados II",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Sergio Serra",
+    "Maria Luiza Campos"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP491"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": "P",
+     "sala": "LabDados",
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP491"
+    },
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 900,
+     "fim_min": 1020,
+     "inicio": "15:00",
+     "fim": "17:00",
+     "tipo": "P",
+     "sala": "LabDados",
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP491"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 140,
+   "id": "ICP491-1",
+   "codigo_no_curriculo": "ICP491"
+  },
+  {
+   "codigo": "ICP011",
+   "nome": "Tóp Esp em Ciência de Dados I",
+   "codigos_cruzados": [
+    {
+     "codigo": "ICP631",
+     "nome": "Top. Esp em Sist Inteligentes I",
+     "tipo_de_oferta": "Elet",
+     "numero_siga": null
+    },
+    {
+     "codigo": "ICP711",
+     "nome": "Tóp Esp Sistemas Computação I",
+     "tipo_de_oferta": "Elet",
+     "numero_siga": null
+    }
+   ],
+   "docentes": [
+    "Carolina Marcelino"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 24,
+     "listada_em": "ICP011"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LabDados",
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP011"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LabDados",
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP631"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 143,
+   "id": "ICP011-1",
+   "codigo_no_curriculo": "ICP011"
+  },
+  {
+   "codigo": "ICP465",
+   "nome": "Tóp Esp Informática Sociedade",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Jonice Oliveira"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 10,
+     "listada_em": "ICP465"
+    },
+    {
+     "curso": "PPGI",
+     "nome": "Pós-Graduação Informática",
+     "vagas": 10,
+     "listada_em": "ICP465"
+    },
+    {
+     "curso": "PPGI",
+     "nome": "Pós-Graduação Informática",
+     "vagas": 10,
+     "listada_em": "ICP465"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "P",
+     "sala": "LabDados",
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP465"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "P",
+     "sala": "LabDados",
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP465"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 146,
+   "id": "ICP465-1",
+   "codigo_no_curriculo": "ICP465"
+  },
+  {
+   "codigo": "ICP038",
+   "nome": "Fundamentos Processo Negócio",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Juliana França"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP038"
+    },
+    {
+     "curso": "PPGI",
+     "nome": "Pós-Graduação Informática",
+     "vagas": null,
+     "listada_em": "ICP038"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": null,
+     "sala": "LAB1",
+     "tipo_sala": null,
+     "lotacao": 30,
+     "listada_em": "ICP038"
+    },
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": null,
+     "sala": "LAB1",
+     "tipo_sala": null,
+     "lotacao": 30,
+     "listada_em": "ICP038"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 149,
+   "id": "ICP038-1",
+   "codigo_no_curriculo": "ICP038"
+  },
+  {
+   "codigo": "ICP019",
+   "nome": "Álgebra Linear Aplicada",
+   "codigos_cruzados": [
+    {
+     "codigo": "MAB760",
+     "nome": "Álgebra Linear Computacional",
+     "tipo_de_oferta": "PPGI",
+     "numero_siga": null
+    }
+   ],
+   "docentes": [
+    "João Paixão"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP019"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP019"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAB760"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 152,
+   "id": "ICP019-1",
+   "codigo_no_curriculo": "ICP019"
+  },
+  {
+   "codigo": "ICP616",
+   "nome": "Interação Humano-Computador",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Adriana Vivacqua"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP616"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 780,
+     "fim_min": 900,
+     "inicio": "13:00",
+     "fim": "15:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP616"
+    },
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 900,
+     "fim_min": 1020,
+     "inicio": "15:00",
+     "fim": "17:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP616"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 155,
+   "id": "ICP616-1",
+   "codigo_no_curriculo": "ICP616"
+  },
+  {
+   "codigo": "ICP632",
+   "nome": "Top. Esp em Sist Inteligentes II",
+   "codigos_cruzados": [
+    {
+     "codigo": "ICP012",
+     "nome": "Tóp Esp em Ciência de Dados II",
+     "tipo_de_oferta": "Elet",
+     "numero_siga": null
+    }
+   ],
+   "docentes": [
+    "Daniel Sadoc"
+   ],
+   "tipo_de_oferta": "Elet",
+   "categoria": "eletiva",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP632"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP632"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP012"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 158,
+   "id": "ICP632-1",
+   "codigo_no_curriculo": "ICP632"
+  },
+  {
+   "codigo": "ICP791",
+   "nome": "Técn Elab Trabalho Científico",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Adriana Vivacqua"
+   ],
+   "tipo_de_oferta": "PPGI",
+   "categoria": "pos_graduacao",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 30,
+     "listada_em": "ICP791"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP791"
+    },
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": null,
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "ICP791"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 161,
+   "id": "ICP791-1",
+   "codigo_no_curriculo": "ICP791"
+  },
+  {
+   "codigo": "ICP478",
+   "nome": "Métodos Numéricos I",
+   "codigos_cruzados": [],
+   "docentes": [
+    "Mauro Rincon"
+   ],
+   "tipo_de_oferta": "SVÇ",
+   "categoria": "servico",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": 4,
+   "numeros_siga": [],
+   "abrir": "SIM",
+   "situacao": "confirmada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 10,
+     "listada_em": "ICP478"
+    },
+    {
+     "curso": "MAA",
+     "nome": "Matemática Diurno",
+     "vagas": 20,
+     "listada_em": "ICP478"
+    },
+    {
+     "curso": "MAE",
+     "nome": "Estatística",
+     "vagas": 10,
+     "listada_em": "ICP478"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP478"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": "T",
+     "lotacao": null,
+     "listada_em": "ICP478"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 164,
+   "id": "ICP478-1",
+   "codigo_no_curriculo": "ICP478"
+  },
+  {
+   "codigo": "MAE111",
+   "nome": "Cálculo Infinitesimal I",
+   "codigos_cruzados": [],
+   "docentes": [],
+   "tipo_de_oferta": "2 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 2,
+   "numero_da_turma": 1,
+   "horas_semanais": null,
+   "numeros_siga": [],
+   "abrir": "N/A",
+   "situacao": "externa",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "MAE111"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAE111"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAE111"
+    },
+    {
+     "dia": "SEX",
+     "dia_numero": 4,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAE111"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 311,
+   "id": "MAE111-1",
+   "codigo_no_curriculo": "MAE111"
+  },
+  {
+   "codigo": "MAE992",
+   "nome": "Cálculo Integral e Diferencial II",
+   "codigos_cruzados": [],
+   "docentes": [],
+   "tipo_de_oferta": "3 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 3,
+   "numero_da_turma": 1,
+   "horas_semanais": null,
+   "numeros_siga": [],
+   "abrir": "N/A",
+   "situacao": "externa",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 60,
+     "listada_em": "MAE992"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "SEG",
+     "dia_numero": 0,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAE992"
+    },
+    {
+     "dia": "QUA",
+     "dia_numero": 2,
+     "inicio_min": 600,
+     "fim_min": 720,
+     "inicio": "10:00",
+     "fim": "12:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAE992"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 314,
+   "id": "MAE992-1",
+   "codigo_no_curriculo": "MAE992"
+  },
+  {
+   "codigo": "MAD243",
+   "nome": "Estatística e Probabilidade",
+   "codigos_cruzados": [],
+   "docentes": [],
+   "tipo_de_oferta": "4 T1",
+   "categoria": "periodo",
+   "periodo_recomendado": 4,
+   "numero_da_turma": 1,
+   "horas_semanais": null,
+   "numeros_siga": [],
+   "abrir": "N/A",
+   "situacao": "externa",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 50,
+     "listada_em": "MAD243"
+    },
+    {
+     "curso": "CMT1",
+     "nome": "Bacharelado em Ciências Matemáticas e da Terra",
+     "vagas": 6,
+     "listada_em": "MAD243"
+    },
+    {
+     "curso": "AND1",
+     "nome": "CMT - Análise de Dados",
+     "vagas": 4,
+     "listada_em": "MAD243"
+    }
+   ],
+   "aulas": [
+    {
+     "dia": "TER",
+     "dia_numero": 1,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAD243"
+    },
+    {
+     "dia": "QUI",
+     "dia_numero": 3,
+     "inicio_min": 480,
+     "fim_min": 600,
+     "inicio": "08:00",
+     "fim": "10:00",
+     "tipo": "T",
+     "sala": null,
+     "tipo_sala": null,
+     "lotacao": null,
+     "listada_em": "MAD243"
+    }
+   ],
+   "horario_completo": true,
+   "linha_na_planilha": 317,
+   "id": "MAD243-1",
+   "codigo_no_curriculo": "MAD243"
+  },
+  {
+   "codigo": "ICPZ55",
+   "nome": "Ativ Curricular Extensão - Bcc",
+   "codigos_cruzados": [],
+   "docentes": [],
+   "tipo_de_oferta": "Out",
+   "categoria": "outra",
+   "periodo_recomendado": null,
+   "numero_da_turma": null,
+   "horas_semanais": null,
+   "numeros_siga": [],
+   "abrir": "NÃO",
+   "situacao": "cancelada",
+   "restrita_aos_cursos": [],
+   "vagas_por_curso": [
+    {
+     "curso": "BCC1",
+     "nome": "Ciência da Computação",
+     "vagas": 100,
+     "listada_em": "ICPZ55"
+    }
+   ],
+   "aulas": [],
+   "horario_completo": false,
+   "linha_na_planilha": 320,
+   "id": "ICPZ55-1",
+   "codigo_no_curriculo": "ICPZ55"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "aulas_nao_somam_as_horas",
+   "turma": "ICP115-1",
+   "linha": 53,
+   "detalhe": "ICP115: declara 5 h/semana, mas os encontros listados somam 6 h"
+  },
+  {
+   "tipo": "aulas_nao_somam_as_horas",
+   "turma": "ICP362-1",
+   "linha": 104,
+   "detalhe": "ICP362: declara 2 h/semana, mas os encontros listados somam 4 h"
+  },
+  {
+   "tipo": "horas_diferentes_do_curriculo",
+   "turma": "ICP115-1",
+   "linha": 53,
+   "detalhe": "planilha: 5 h/semana; currículo: 90 h (6 h/semana)"
+  },
+  {
+   "tipo": "horas_diferentes_do_curriculo",
+   "turma": "ICP362-1",
+   "linha": 104,
+   "detalhe": "planilha: 2 h/semana; currículo: 60 h (4 h/semana)"
+  }
+ ]
+}
