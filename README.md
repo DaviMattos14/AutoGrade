@@ -46,6 +46,7 @@ Também é possível consultar todas as ofertas cadastradas, pesquisando por có
 - Visualização da grade em tabela por dia da semana e horário.
 - Exportação dos horários em CSV.
 - Consulta separada de todas as ofertas por período, obrigatórias e optativas.
+- Exibição do período de ofertas mais recente e da data/hora da última atualização.
 
 ## Privacidade
 

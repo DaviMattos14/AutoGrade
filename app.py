@@ -98,6 +98,10 @@ def formatar_data(iso):
     return datetime.fromisoformat(iso).strftime("%d/%m/%Y") if iso else "data desconhecida"
 
 
+def formatar_data_hora(iso):
+    return datetime.fromisoformat(iso).strftime("%d/%m/%Y às %H:%M") if iso else "data desconhecida"
+
+
 # ======================================================================================
 # Estado da sessão
 # ======================================================================================
@@ -215,7 +219,10 @@ def tela_envio():
         st.stop()
     # Usa automaticamente o período mais recente disponível na base de ofertas.
     periodo = next(reversed(ofertas))
+    meta_ofertas = ler_json_da_pasta(ofertas[periodo])["_meta"]
 
+    st.caption(f'Última atualização das ofertas ({periodo}): '
+               f'**{formatar_data_hora(meta_ofertas.get("gerado_em"))}**.')
     esquerda, direita = st.columns([3, 2], gap="large")
     with esquerda:
         with st.container(border=True):
@@ -777,9 +784,11 @@ def tela_ofertas():
         st.info("Não encontrei nenhum arquivo ofertas_<período>.json na pasta ofertas.")
         return
     periodos = list(ofertas_por_periodo)
-    inicial = st.session_state.periodo if st.session_state.periodo in periodos else periodos[-1]
+    periodo_mais_recente = periodos[-1]
     if len(periodos) > 1:
-        periodo = st.selectbox("Período das ofertas", periodos, index=periodos.index(inicial), key="periodo_da_aba_de_ofertas")
+        # A chave muda quando surge um período novo, sem apagar a escolha manual na sessão atual.
+        periodo = st.selectbox("Período das ofertas", periodos, index=periodos.index(periodo_mais_recente),
+                               key=f"periodo_da_aba_de_ofertas_{periodo_mais_recente}")
     else:
         periodo = periodos[0]
     ofertas = ler_json_da_pasta(ofertas_por_periodo[periodo])
