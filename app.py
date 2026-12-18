@@ -221,8 +221,9 @@ def tela_envio():
     periodo = next(reversed(ofertas))
     meta_ofertas = ler_json_da_pasta(ofertas[periodo])["_meta"]
 
-    st.caption(f'Última atualização das ofertas ({periodo}): '
-               f'**{formatar_data_hora(meta_ofertas.get("gerado_em"))}**.')
+    st.info(f'**Última atualização**  \n'
+            f'{formatar_data_hora(meta_ofertas.get("gerado_em"))} · Período **{periodo}**',
+            icon=":material/update:")
     esquerda, direita = st.columns([3, 2], gap="large")
     with esquerda:
         with st.container(border=True):
