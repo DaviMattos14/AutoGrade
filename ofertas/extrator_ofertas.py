@@ -4,12 +4,12 @@ extrator_ofertas.py: transforma a planilha de ofertas ("Planejado-AAAA-N - Visua
 ofertas que o motor (motor_grade.py) e o app (app.py) leem.
 
 Uso:
-    python extrator_ofertas.py "Planejado-2027-1 - Visualização.xlsx" --curriculo curriculo_85783_2022-2.json
+    python extrator_ofertas.py "Planejado-2027-1 - Visualização.xlsx"
     python extrator_ofertas.py "Planejado-2027-1 - Visualização - Turmas.csv"
 
 Aceita .xlsx (aba "Turmas") ou .csv (a aba "Turmas" exportada). Opções:
     --curriculo  currículo em JSON. Serve para normalizar códigos antigos (ICP101 -> ICP359) e conferir as horas.
-                 Se omitido, procura curriculo_*.json na pasta atual e em grades_curricular/.
+                 Padrão: grades_curricular/curriculo_85783_2022-2.json.
     --periodo    ex.: 2027-1. Se omitido, é lido do nome do arquivo.
     --curso      sigla do curso que filtra as turmas (padrão BCC): fica quem tem vaga para ele.
     --todas      não filtra por curso: exporta todas as turmas da planilha.
@@ -44,6 +44,11 @@ COLUNA = {
     "dia": 12, "horario": 13, "tipo_da_aula": 14, "sala": 15, "tipo_da_sala": 16, "lotacao": 17,
 }
 TOTAL_DE_COLUNAS = 18
+CURRICULO_PADRAO = (
+    Path(__file__).resolve().parent.parent
+    / "grades_curricular"
+    / "curriculo_85783_2022-2.json"
+)
 
 # (linha do cabeçalho: 0 = linha dos grupos, 1 = linha dos nomes das colunas) -> {coluna: início do texto esperado}
 # Só o começo do texto é comparado, porque alguns títulos trazem contagens que mudam ("Já pode abrir? S:94 N:1").
@@ -288,11 +293,9 @@ def agrupar_em_blocos(linhas, primeira_linha_de_dados):
 # Construção do JSON
 # ----------------------------------------------------------------------------------------------
 def carregar_curriculo(caminho_informado):
-    """Currículo informado, ou o mais recente que estiver na pasta atual / em grades_curricular/."""
-    if caminho_informado:
-        return json.loads(Path(caminho_informado).read_text(encoding="utf-8"))
-    candidatos = sorted(Path(".").glob("curriculo_*.json")) + sorted(Path("grades_curricular").glob("curriculo_*.json"))
-    return json.loads(candidatos[-1].read_text(encoding="utf-8")) if candidatos else None
+    """Carrega o currículo informado ou o currículo padrão do repositório."""
+    caminho = Path(caminho_informado) if caminho_informado else CURRICULO_PADRAO
+    return json.loads(caminho.read_text(encoding="utf-8"))
 
 
 def horas_dos_encontros(aulas):
@@ -420,7 +423,10 @@ def extrair_ofertas(caminho, curriculo=None, periodo=None, curso="BCC", todas=Fa
 def main():
     analisador = argparse.ArgumentParser(description="Converte a planilha de ofertas (.xlsx ou .csv) no JSON do motor.")
     analisador.add_argument("planilha", help="arquivo .xlsx (aba Turmas) ou .csv da aba Turmas")
-    analisador.add_argument("--curriculo", help="currículo em JSON (normaliza códigos antigos e confere as horas)")
+    analisador.add_argument(
+        "--curriculo",
+        help="currículo em JSON (padrão: grades_curricular/curriculo_85783_2022-2.json)",
+    )
     analisador.add_argument("--periodo", help="ex.: 2027-1 (padrão: lido do nome do arquivo)")
     analisador.add_argument("--curso", default="BCC", help="sigla do curso que filtra as turmas (padrão BCC)")
     analisador.add_argument("--todas", action="store_true", help="exporta todas as turmas, sem filtrar por curso")

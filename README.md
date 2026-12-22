@@ -94,10 +94,10 @@ A interface estará disponível em `http://localhost:8501`.
 
 ## Testes
 
-Execute os testes do motor com:
+Execute todos os testes com:
 
 ```bash
-python -m unittest test_motor_grade.py
+python -m unittest
 ```
 
 ## Observação
